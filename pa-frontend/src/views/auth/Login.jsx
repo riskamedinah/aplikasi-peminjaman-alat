@@ -295,9 +295,6 @@ const Login = () => {
           <div className="left-grid" />
 
          <div className="brand-mark">
-  <div className="brand-icon">
-    <img src="/logo-grafika.webp" alt="Logo Sekolah" className="school-logo" />
-  </div>
   <span className="brand-name">Altera</span>
 </div>
 

@@ -65,7 +65,6 @@ export default function PetugasLayout() {
         style={{ background: 'linear-gradient(180deg, #1A1F3C 0%, #111427 100%)' }}
       >
         <div className="flex items-center gap-3 px-5 py-4 border-b border-white/5">
-          <img src="/logo-grafika.webp" alt="Logo" className="w-8 h-8 object-contain flex-none" />
           <div className="flex-1 min-w-0">
             <p className="text-white font-semibold text-sm leading-tight tracking-tight">Altera</p>
             <p className="text-white/30 text-[10px] font-medium tracking-widest uppercase">Panel Petugas</p>

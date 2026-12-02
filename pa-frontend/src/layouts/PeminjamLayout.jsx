@@ -62,9 +62,8 @@ export default function PeminjamLayout() {
           display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: 64,
         }}>
 
-          {/* Logo */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <img src="/logo-grafika.webp" alt="Logo" style={{ width: 32, height: 32, objectFit: 'contain' }} />
+          {/* Brand Name */}
+          <div style={{ display: 'flex', alignItems: 'center' }}>
             <span style={{ color: '#fff', fontWeight: 700, fontSize: 18, letterSpacing: '-0.3px' }}>
               Altera
             </span>
